@@ -1,1 +1,2 @@
-Welcome to the test3842 wiki!
+Code 3842
+[3842](3842.md)
